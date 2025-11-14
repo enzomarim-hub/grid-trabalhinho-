@@ -1,0 +1,88 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body{
+  height: 100vh;
+
+}
+.conteiner{
+  height: 100vh;
+  width:100vw ;
+  display:grid;
+  grid-template-columns:1fr 1fr 1fr;
+  grid-template-rows: 0.5fr 1fr 1.5fr;
+  grid-template-areas: 
+  "analise analise1 analise2"
+  "grafico grafico1 grafico2"
+  "estastisticas estastisticas1 estastisticas2" ;
+  gap: 10px;
+  padding: 10px;
+  background-color: rgb(40, 40, 46);
+  
+
+
+}
+.logo{
+  display: flex;
+  justify-content:flex-end;
+  
+}
+.formulario1{
+  display: flex;
+  justify-content: center;
+  color: LightGrey;
+}
+
+.formulario2{
+  display: flex;
+  justify-content: center;
+  color: LightGrey;
+}
+.formulario3{
+  display: flex;
+  justify-content: center;
+  color: LightGrey;
+
+}
+.analise{
+  border: 1px;
+  grid-area:analise ;
+  color: LightGrey;
+}
+.grafico{
+  border: 1px solid black;
+  grid-area:grafico ;
+ 
+}
+.estastisticas{
+  border: 1px solid black;
+  grid-area:estastisticas ;
+}
+.analise1{
+  border: 1px ;
+  grid-area:analise1 ;
+  
+}
+.grafico1{
+  border: 1px solid black;
+  grid-area:grafico1 ;
+}
+.estastisticas1{
+  border: 1px solid black;
+  grid-area:estastisticas1 ;
+}
+.analise2{
+  border: 1px;
+  grid-area:analise2 ;
+  color: aliceblue;
+}
+.grafico2{
+  border: 1px solid black;
+  grid-area:grafico2 ;
+}
+.estastisticas2{
+  border: 1px solid black;
+  grid-area:estastisticas2 ;
+}

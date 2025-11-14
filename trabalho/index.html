@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Trabalho</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+   
+</head>
+<body>
+  <div class="conteiner">
+    <div class="analise"><h1><br>Analise de grafico</h1></div>
+    <div class="analise1">
+      <div class="formulario1">
+        <label><b><h2>mes</h1></b></label>
+        <select name="" id="mes do ano">
+          <option>Todos</option>
+          <option>Janeiro</option>
+          <option value="">Fevereiro</option>
+          <option value="">Março</option>
+          <option value="">Abril</option>
+          <option value="">Maio</option>
+          <option value="">Junho</option>
+          <option value="">Julho</option>
+          <option value="">Agosto</option>
+          <option value="">Setembro</option>
+          <option value="">Outubro</option>
+          <option value="">Novenbro</option>
+          <option value="">Dezembro</option>
+        </select>
+      </div>
+      <div class="formulario2">
+         <label><b><h2>Equipe de vendas</h1></b></label>
+        <select name="" id="vendas">
+          <option>Todos</option>
+          <option value="">equipe alfa</option>
+          <option value="">equipe beta</option>
+          <option value="">equipe delta</option>
+        
+        </select>
+      </div>
+      <div class="formulario3">
+         <label><b><h2>Fornecedores</h2></b></label>
+        <select name="" id="vendas">
+          <option>Todos</option>
+          <option value="">casas do chico</option>
+          <option value="">creino dos mamaco</option>
+          <option value="">casa do sul</option>
+          <option value="">labubetes</option>
+          <option value="">godes boobie</option>
+        </select>
+      </div>
+    </div>
+    <div class="analise2">
+      <div class="logo"><H1>⟦ ENZO 𝓖𝓡𝓐́𝓕𝓘𝓒𝓞𝓢 ⟧ <br>• aprenda aqui •</H1></div>
+    </div>
+    <div class="grafico">
+     
+        <canvas id="grafico" style="width: 100px; height: 100px;"></canvas>
+        <script>
+    const ctx = document.getElementById('grafico');
+    new Chart(ctx, {
+      type: 'bar',
+      data: {
+        labels: ['casas do chico ', 'reino dos mamaco', 'casa do sul', 'labubetes', 'godes boobie'],
+        datasets: [{
+          label: '# dinheiro fornecido',
+          data: [ 70000, 64000, 50000, 90000, 40000],
+          borderWidth: 1
+        }]
+      },
+      options: {
+        scales: {
+          y: {
+            beginAtZero: true
+          }
+        }
+      }
+    });
+  </script>
+
+ 
+    </div>
+    <div class="grafico1">
+     
+    </div>
+    <div class="grafico2"></div>
+
+    <div class="estastisticas"></div>
+    <div class="estastisticas1"></div>
+    <div class="estastisticas2"></div>
+
+
+  </div>
+</body>
+</html>
